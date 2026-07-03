@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-image: url(./modern-living-room-interior-2021-09-02-08-41-17-utc\ \(2\).png);
+}
+
+.header{
+    width: 100%;
+    height: 90vh;
+    background: linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+    url(gome.png);
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    position: relative;
+}
+
+
+nav{
+    position: absolute;
+    left: 60px;
+    top: 30px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding-top: 35px;
+}
+
+ul li{
+    cursor: pointer;
+    font-size: 16px;
+}
+
+h3{
+    font-size: 55px;
+    margin-top: 140px;
+    line-height: 70px;
+}
+
+.header p{
+    margin-top: 25px;
+    color:#ddd;
+    line-height: 28px;
+}
+
+button{
+    margin-top: 35px;
+    padding: 15px 35px;
+    border: none;
+    border-radius: 8px;
+    background: hsla(0, 0%, 89%, 0.4);
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #b78d33;
+}
+
+
+section{
+    width: 85%;
+    margin: -50px;
+    background: #2f8d89;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 30px;
+    border-radius: 15px;
+    color: white;
+    position: relative;
+    z-index: 100;
+}
+
+.div{
+    text-align: center;
+    border-right: 1px solid rgba(255,255,255,.4);
+    flex: 1;
+}
+
+.div:last-child{
+    border-right: none;
+}
+
+.div h4{
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.div p{
+    font-size: 15px;
+    color: #e9e9e9;
+}
